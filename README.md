@@ -1,8 +1,8 @@
 ### 👋 Hi, I'm Raman Thete
 
-🧪 **Software Tester – Life Insurance** · 2+ years testing the **LifeAsia (AS400)** Policy Administration System
-📋 New Business, Policy Issuance & Policy Servicing – Lapse, Paid-Up, Surrender, Revival, Death Claim, Maturity
-🛠️ Manual & Functional Testing · Regression / Smoke / Sanity · Test Case Design · Defect Tracking in JIRA · STLC · UAT support
+🧪 **Software Tester – Life Insurance** · 2+ years testing the **LifeAsia (AS400)** Policy Administration System  
+📋 New Business, Policy Issuance & Policy Servicing – Lapse, Paid-Up, Surrender, Revival, Death Claim, Maturity  
+🛠️ Manual & Functional Testing · Regression / Smoke / Sanity · Test Case Design · Defect Tracking in JIRA · STLC · UAT support  
 📍 Mumbai, India
 
 ### 📁 QA portfolio
